@@ -1,0 +1,42 @@
+[
+    {
+        "browserName": "Chrome",
+        "activeUsers": 850
+    },
+    {
+        "browserName": "Android Webview",
+        "activeUsers": 78
+    },
+    {
+        "browserName": "Safari",
+        "activeUsers": 35
+    },
+    {
+        "browserName": "Edge",
+        "activeUsers": 30
+    },
+    {
+        "browserName": "Mozilla Compatible Agent",
+        "activeUsers": 20
+    },
+    {
+        "browserName": "Firefox",
+        "activeUsers": 18
+    },
+    {
+        "browserName": "Samsung Internet",
+        "activeUsers": 15
+    },
+    {
+        "browserName": "Opera",
+        "activeUsers": 13
+    },
+    {
+        "browserName": "Safari (in-app)",
+        "activeUsers": 10
+    },
+    {
+        "browserName": "UC Browser",
+        "activeUsers": 7
+    }
+]

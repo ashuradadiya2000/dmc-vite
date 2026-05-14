@@ -1,0 +1,50 @@
+{
+    "backlink_count": 150,
+    "referring_domain_count": 75,
+    "time_series_data": [
+        {
+            "date": "2024-01-01",
+            "new_referring_domains": 10,
+            "lost_referring_domains": 5,
+            "referring_pages": 20,
+            "referring_domains": 30
+        },
+        {
+            "date": "2024-02-01",
+            "new_referring_domains": 15,
+            "lost_referring_domains": 2,
+            "referring_pages": 25,
+            "referring_domains": 35
+        },
+        {
+            "date": "2024-03-01",
+            "new_referring_domains": 12,
+            "lost_referring_domains": 4,
+            "referring_pages": 22,
+            "referring_domains": 32
+        },
+        {
+            "date": "2024-04-01",
+            "new_referring_domains": 17,
+            "lost_referring_domains": 5,
+            "referring_pages": 25,
+            "referring_domains": 35
+        },
+        {
+            "date": "2024-05-01",
+            "new_referring_domains": 18,
+            "lost_referring_domains": 6,
+            "referring_pages": 27,
+            "referring_domains": 37
+        },
+        {
+            "date": "2024-06-01",
+            "new_referring_domains": 19,
+            "lost_referring_domains": 8,
+            "referring_pages": 30,
+            "referring_domains": 28
+        }
+    ],
+    "home_page_link_count": 50,
+    "inner_page_link_count": 100
+}

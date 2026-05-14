@@ -1,0 +1,17 @@
+export const chartAxis = {
+  'map_ranking': 1,
+  'review': 2,
+  'top_ad': 3,
+  'bottom_ad': 4,
+  "faq": 5,
+  "video": 6,
+  "image": 7,
+  "jobs": 8,
+  "reciepes": 9,
+  "sitelinks": 10,
+  "people_also_ask": 11,
+  "shoping_result": 12,
+  "hotel_pack": 13,
+  "top_stories": 14,
+  "sponsored_ad": 15,
+}

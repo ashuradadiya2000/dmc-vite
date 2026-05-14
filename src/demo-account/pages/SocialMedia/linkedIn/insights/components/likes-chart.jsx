@@ -1,0 +1,183 @@
+import moment from 'moment';
+import React, { useEffect, useState } from 'react'
+import ReactApexChart from 'react-apexcharts';
+import { formatCash, isArrayValid } from '../../../../../../helper';
+import { dailyFollowers, postInsights } from '../data';
+const LikesChart = () => {
+  const [chartData, setChartData] = useState('');
+  const insightsPostList = postInsights && Object.entries(postInsights)?.map(([timestamp, values]) => {
+    return {
+      timestamp,
+      ...values
+    };
+  });
+
+  useEffect(() => {
+    if (dailyFollowers?.current || insightsPostList) {
+      const organic = isArrayValid(dailyFollowers?.current?.organic)?.map(item => ({
+        date: new Date(item?.timestamp),
+        ...item
+      }));
+      const paid = isArrayValid(dailyFollowers?.current?.paid)?.map(item => ({
+        date: new Date(item?.timestamp),
+        ...item
+      }));
+      const insightsList = isArrayValid(insightsPostList)?.map(item => ({
+        date: new Date(parseInt(item?.timestamp)),
+        ...item
+      }));
+      setChartData({ organic, paid, insightsList })
+    }
+  }, []);
+
+  const chartDataList = {
+    series: [
+      {
+        name: 'Organic',
+        data: isArrayValid(chartData?.organic)?.map((ele) => ele?.count ?? [])
+      },
+      {
+        name: 'Paid',
+        data: isArrayValid(chartData?.paid)?.map((ele) => ele?.count ?? [])
+      },
+      {
+        name: 'Click',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.clickCount ?? [])
+      },
+      {
+        name: 'Comment',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.commentCount ?? [])
+      },
+      {
+        name: 'Engagement',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.engagement?.toFixed(2) ?? [])
+      },
+      {
+        name: 'Visitors',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.impressionCount ?? [])
+      },
+      {
+        name: 'Like',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.likeCount ?? [])
+      },
+      {
+        name: 'Share',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.shareCount ?? [])
+      },
+      {
+        name: 'Unique Visitors',
+        data: isArrayValid(chartData?.insightsList)?.map((ele) => ele?.uniqueImpressionsCount ?? [])
+      },
+    ],
+    options: {
+      chart: {
+        height: 350,
+        type: 'area',
+        toolbar: {
+          show: false
+        },
+        zoom: {
+          enabled: false
+        },
+      },
+      dataLabels: {
+        enabled: false
+      },
+      legend: {
+        show: true,
+        horizontalAlign: 'right',
+        position: 'top',
+      },
+      grid: {
+        borderColor: '#cacaca',
+        strokeDashArray: 3,
+        xaxis: {
+          lines: {
+            opacity: 1,
+            show: true
+          }
+        },
+        padding: {
+          top: 0,
+        },
+      },
+
+      stroke: {
+        curve: 'smooth',
+        width: [1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5, 1.5],
+      },
+      xaxis: {
+        axisBorder: {
+          show: false,
+        },
+        axisTicks: {
+          show: false,
+        },
+        labels: {
+          rotate: 0
+        },
+        tickPlacement: 'between',
+        tickAmount: 5,
+        categories: isArrayValid(chartData?.insightsList)?.map((ele) => moment(ele?.date).format("D MMM YYYY") ?? []),
+      },
+      yaxis: {
+        axisBorder: {
+          show: false,
+        },
+        axisTicks: {
+          show: false,
+        },
+        min: 0,
+        labels: {
+          formatter: function (value) {
+            return formatCash(value);
+          }
+        },
+        scrollbar: {
+          enabled: true
+        },
+      },
+      tooltip: {
+        y: {
+          formatter: function (value) {
+            return formatCash(value);
+          }
+        }
+      },
+      colors: ['#007BB6', '#A2C2D1', '#00ACFF', '#a2d5c6', '#f7dc61', '#892ba3', '#9a9fa6', '#d39d99', '#fe3a9e'],
+      responsive: [
+        {
+          breakpoint: 767,
+          options: {
+            chart: {
+              height: 280
+            },
+            xaxis: {
+              tickAmount: 2,
+              labels: {
+                rotate: -45
+              },
+            },
+          }
+        }
+      ],
+    },
+  };
+
+  return (
+    <>
+      <div className='analytics-card card'>
+        <div className='title-text'>
+          <h6 className='mb-0'>Insights</h6>
+        </div>
+        <div className='card-body p-3'>
+          <div id="engagementchart" className='chart-list-wrapper countryList-chart'>
+            <ReactApexChart options={chartDataList?.options} series={chartDataList?.series} height={280} />
+          </div>
+        </div>
+      </div>
+    </>
+  )
+}
+
+export default LikesChart

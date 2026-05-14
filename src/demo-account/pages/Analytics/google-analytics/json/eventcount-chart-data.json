@@ -1,0 +1,26 @@
+[
+    {
+        "currentData": "Organic Search",
+        "eventCount": 150
+    },
+    {
+        "currentData": "Paid Search",
+        "eventCount": 90
+    },
+    {
+        "currentData": "Direct",
+        "eventCount": 70
+    },
+    {
+        "currentData": "Organic Social",
+        "eventCount": 120
+    },
+    {
+        "currentData": "Referral",
+        "eventCount": 50
+    },
+    {
+        "currentData": "Cross-network",
+        "eventCount": 30
+    }
+]

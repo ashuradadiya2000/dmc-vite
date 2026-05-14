@@ -1,0 +1,14 @@
+[
+    {
+        "dimensionType": "DESKTOP",
+        "ctr": 0.5
+    },
+    {
+        "dimensionType": "MOBILE",
+        "ctr": 0.7
+    },
+    {
+        "dimensionType": "TABLET",
+        "ctr": 0.6
+    }
+]

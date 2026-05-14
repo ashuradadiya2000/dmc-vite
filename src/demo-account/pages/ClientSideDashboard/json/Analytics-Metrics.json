@@ -1,0 +1,42 @@
+{
+    "currentMetrics": {
+        "totalRevenue": 12000,
+        "totalUsers": 500,
+        "sessions": 300,
+        "bounceRate": 20,
+        "averageSessionDuration": 300,
+        "engagedSessions": 150,
+        "eventCount": 50
+    },
+    "previousMetrics": {
+        "totalRevenue": 10000,
+        "totalUsers": 450,
+        "sessions": 280,
+        "bounceRate": 25,
+        "averageSessionDuration": 290,
+        "engagedSessions": 130,
+        "eventCount": 40
+    },
+    "conversions": {
+        "currentConversions": [
+            {
+                "dimensionValue": "Schedule A Call Pop Up ",
+                "conversions": 30
+            },
+            {
+                "dimensionValue": "Video Complete",
+                "conversions": 20
+            }
+        ],
+        "preConversions": [
+            {
+                "dimensionValue": "Schedule A Call Pop Up",
+                "conversions": 25
+            },
+            {
+                "dimensionValue": "Video Complete",
+                "conversions": 15
+            }
+        ]
+    }
+}

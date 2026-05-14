@@ -1,0 +1,26 @@
+[
+    {
+        "currentData": "Organic Search",
+        "sessions": 1200
+    },
+    {
+        "currentData": "Paid Search",
+        "sessions": 800
+    },
+    {
+        "currentData": "Direct",
+        "sessions": 600
+    },
+    {
+        "currentData": "Organic Social",
+        "sessions": 700
+    },
+    {
+        "currentData": "Referral",
+        "sessions": 400
+    },
+    {
+        "currentData": "Cross-network",
+        "sessions": 300
+    }
+]

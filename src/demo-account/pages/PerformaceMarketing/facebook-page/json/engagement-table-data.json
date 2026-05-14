@@ -1,0 +1,53 @@
+[
+    {
+        "id": 1,
+        "name": "Instagram post: This stunning design blends...",
+        "campaign_name": "Instagram post: This stunning design blends...",
+        "adset_name": "Instagram Post",
+        "reach": 1000,
+        "cost_per_link_clicks": 0.5,
+        "clicks": 200,
+        "impressions": 5000,
+        "cpc": 0.25,
+        "ctr": 4,
+        "spend": 50,
+        "cpm": 10,
+        "cpp": 5,
+        "account_currency": "USD",
+        "thumbnail_url": "https://i.pinimg.com/236x/e2/b0/79/e2b079dc4041a0eb062d8538938b2668.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Instagram post: Discover a 2 BHK at Runwal Eirene....",
+        "campaign_name": "Instagram post: Discover a 2 BHK at Runwal Eirene...",
+        "adset_name": "Instagram Post",
+        "reach": 1500,
+        "cost_per_link_clicks": 0.6,
+        "clicks": 300,
+        "impressions": 6000,
+        "cpc": 0.2,
+        "ctr": 5,
+        "spend": 75,
+        "cpm": 12,
+        "cpp": 6,
+        "account_currency": "USD",
+        "thumbnail_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Instagram post: Experience the perfect blend of...",
+        "campaign_name": "Instagram post: Experience the perfect blend of...",
+        "adset_name": "Instagram Post",
+        "reach": 1500,
+        "cost_per_link_clicks": 0.6,
+        "clicks": 300,
+        "impressions": 6000,
+        "cpc": 0.2,
+        "ctr": 5,
+        "spend": 75,
+        "cpm": 12,
+        "cpp": 6,
+        "account_currency": "USD",
+        "thumbnail_url": "https://i.pinimg.com/236x/ca/88/e8/ca88e87e024dcefa19e64a65ea970a7a.jpg"
+    }
+]

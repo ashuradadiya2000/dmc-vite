@@ -1,0 +1,26 @@
+[
+    {
+        "currentData": "Organic Search",
+        "conversions": 300
+    },
+    {
+        "currentData": "Paid Search",
+        "conversions": 200
+    },
+    {
+        "currentData": "Direct",
+        "conversions": 150
+    },
+    {
+        "currentData": "Organic Social",
+        "conversions": 250
+    },
+    {
+        "currentData": "Referral",
+        "conversions": 250
+    },
+    {
+        "currentData": "Cross-network",
+        "conversions": 100
+    }
+]

@@ -1,0 +1,78 @@
+{
+    "facebook": {
+        "curr_data": {
+            "insight": {
+                "like": 1500,
+                "follower": 1200,
+                "posts": 75,
+                "organic_impressions": 3000,
+                "link_clicks": 500,
+                "impression": 146
+            },
+            "followers_count": 1200
+        },
+        "pre_data": {
+            "insight": {
+                "like": 1300,
+                "unfollower": 1000,
+                "posts": 70,
+                "organic_impressions": 2800,
+                "link_clicks": 450,
+                "impression": 146
+            }
+        },
+        "share_count": 250,
+        "comment_count": 75
+    },
+    "instagram": {
+        "curr_data": {
+            "total_likes": 800,
+            "follower_count": 900,
+            "posts": 50,
+            "reach": 2000,
+            "shares": 100,
+            "comments": 50,
+            "saves": 30,
+            "impressions": 3000
+        },
+        "total_followers": 900
+    },
+    "linkedin": {
+        "curr_data": {
+            "insight": {
+                "follower_count": 600
+            }
+        },
+        "linkedinAccount": {
+            "followers": 600
+        },
+        "linkedinData": [
+            {
+                "likeCount": 100,
+                "uniqueImpressionsCount": 400,
+                "shareCount": 10,
+                "commentCount": 5,
+                "impressionCount": 600
+            },
+            {
+                "likeCount": 150,
+                "uniqueImpressionsCount": 450,
+                "shareCount": 12,
+                "commentCount": 8,
+                "impressionCount": 800
+            }
+        ]
+    },
+    "youtube": {
+        "curr_data": {
+            "total_likes": 14193,
+            "total_followers": 14080,
+            "total_posts": 20,
+            "total_reach": 21000,
+            "total_shares": 50,
+            "total_comments": 95,
+            "total_impressions": 12300,
+            "link_clicks": 500
+        }
+    }
+}

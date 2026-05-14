@@ -1,0 +1,14 @@
+[
+    {
+        "dimensionType": "DESKTOP",
+        "clicks": 120
+    },
+    {
+        "dimensionType": "MOBILE",
+        "clicks": 80
+    },
+    {
+        "dimensionType": "TABLET",
+        "clicks": 150
+    }
+]

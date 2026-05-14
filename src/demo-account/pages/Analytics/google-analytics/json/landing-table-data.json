@@ -1,0 +1,186 @@
+{
+    "currentList": [
+        {
+            "currentData": "(direct) / (none)",
+            "screenPageViews": 1500,
+            "screenPageViewsPerUser": 2.5,
+            "averageSessionDuration": 66,
+            "conversions": 5,
+            "eventCount": 120,
+            "totalRevenue": 1000
+        },
+        {
+            "currentData": "google / cpc",
+            "screenPageViews": 2000,
+            "screenPageViewsPerUser": 3,
+            "averageSessionDuration": 75,
+            "conversions": 10,
+            "eventCount": 150,
+            "totalRevenue": 1200
+        },
+        {
+            "currentData": "google / organic",
+            "screenPageViews": 1800,
+            "screenPageViewsPerUser": 2.8,
+            "averageSessionDuration": 70,
+            "conversions": 8,
+            "eventCount": 130,
+            "totalRevenue": 1100
+        },
+        {
+            "currentData": "local / organic",
+            "screenPageViews": 900,
+            "screenPageViewsPerUser": 2.2,
+            "averageSessionDuration": 50,
+            "conversions": 3,
+            "eventCount": 80,
+            "totalRevenue": 500
+        },
+        {
+            "currentData": "in.indeed.com / referral",
+            "screenPageViews": 600,
+            "screenPageViewsPerUser": 1.5,
+            "averageSessionDuration": 45,
+            "conversions": 1,
+            "eventCount": 60,
+            "totalRevenue": 200
+        },
+        {
+            "currentData": "bing / organic",
+            "screenPageViews": 750,
+            "screenPageViewsPerUser": 1.8,
+            "averageSessionDuration": 40,
+            "conversions": 2,
+            "eventCount": 55,
+            "totalRevenue": 300
+        },
+        {
+            "currentData": "linktr.ee / referral",
+            "screenPageViews": 500,
+            "screenPageViewsPerUser": 1.6,
+            "averageSessionDuration": 30,
+            "conversions": 1,
+            "eventCount": 40,
+            "totalRevenue": 150
+        },
+        {
+            "currentData": "glassdoor.co.in / referral",
+            "screenPageViews": 450,
+            "screenPageViewsPerUser": 1.4,
+            "averageSessionDuration": 35,
+            "conversions": 2,
+            "eventCount": 30,
+            "totalRevenue": 180
+        },
+        {
+            "currentData": "l.facebook.com / referral",
+            "screenPageViews": 800,
+            "screenPageViewsPerUser": 2.0,
+            "averageSessionDuration": 55,
+            "conversions": 4,
+            "eventCount": 70,
+            "totalRevenue": 400
+        },
+        {
+            "currentData": "realitytoursandtravel.com / referral",
+            "screenPageViews": 300,
+            "screenPageViewsPerUser": 1.2,
+            "averageSessionDuration": 20,
+            "conversions": 0,
+            "eventCount": 20,
+            "totalRevenue": 100
+        }
+    ],
+    "preList": [
+        {
+            "preData": "(direct) / (none)",
+            "screenPageViews": 1400,
+            "screenPageViewsPerUser": 2.3,
+            "averageSessionDuration": 60,
+            "conversions": 4,
+            "eventCount": 100,
+            "totalRevenue": 950
+        },
+        {
+            "preData": "google / cpc",
+            "screenPageViews": 1800,
+            "screenPageViewsPerUser": 2.8,
+            "averageSessionDuration": 70,
+            "conversions": 9,
+            "eventCount": 130,
+            "totalRevenue": 1100
+        },
+        {
+            "preData": "google / organic",
+            "screenPageViews": 1600,
+            "screenPageViewsPerUser": 2.5,
+            "averageSessionDuration": 65,
+            "conversions": 6,
+            "eventCount": 120,
+            "totalRevenue": 900
+        },
+        {
+            "preData": "local / organic",
+            "screenPageViews": 850,
+            "screenPageViewsPerUser": 2.0,
+            "averageSessionDuration": 55,
+            "conversions": 2,
+            "eventCount": 75,
+            "totalRevenue": 450
+        },
+        {
+            "preData": "in.indeed.com / referral",
+            "screenPageViews": 500,
+            "screenPageViewsPerUser": 1.5,
+            "averageSessionDuration": 40,
+            "conversions": 1,
+            "eventCount": 50,
+            "totalRevenue": 150
+        },
+        {
+            "preData": "bing / organic",
+            "screenPageViews": 700,
+            "screenPageViewsPerUser": 1.7,
+            "averageSessionDuration": 42,
+            "conversions": 1,
+            "eventCount": 65,
+            "totalRevenue": 350
+        },
+        {
+            "preData": "linktr.ee / referral",
+            "screenPageViews": 450,
+            "screenPageViewsPerUser": 1.5,
+            "averageSessionDuration": 35,
+            "conversions": 1,
+            "eventCount": 40,
+            "totalRevenue": 130
+        },
+        {
+            "preData": "glassdoor.co.in / referral",
+            "screenPageViews": 400,
+            "screenPageViewsPerUser": 1.3,
+            "averageSessionDuration": 30,
+            "conversions": 1,
+            "eventCount": 25,
+            "totalRevenue": 150
+        },
+        {
+            "preData": "l.facebook.com / referral",
+            "screenPageViews": 750,
+            "screenPageViewsPerUser": 1.9,
+            "averageSessionDuration": 50,
+            "conversions": 3,
+            "eventCount": 70,
+            "totalRevenue": 350
+        },
+        {
+            "preData": "realitytoursandtravel.com / referral",
+            "screenPageViews": 250,
+            "screenPageViewsPerUser": 1.0,
+            "averageSessionDuration": 15,
+            "conversions": 0,
+            "eventCount": 15,
+            "totalRevenue": 80
+        }
+    ]
+}

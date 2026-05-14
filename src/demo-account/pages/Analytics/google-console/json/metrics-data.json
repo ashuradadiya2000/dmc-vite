@@ -1,0 +1,30 @@
+{
+    "currentGSCData": [
+        {
+            "clicks": 100,
+            "impressions": 1000,
+            "ctr": 0.1,
+            "position": 2
+        },
+        {
+            "clicks": 150,
+            "impressions": 1200,
+            "ctr": 0.125,
+            "position": 1.5
+        }
+    ],
+    "prevGSCData": [
+        {
+            "clicks": 90,
+            "impressions": 900,
+            "ctr": 0.1,
+            "position": 2.5
+        },
+        {
+            "clicks": 120,
+            "impressions": 1100,
+            "ctr": 0.109,
+            "position": 2
+        }
+    ]
+}

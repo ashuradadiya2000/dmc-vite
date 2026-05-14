@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "dimensionType": "2024-01-01",
+        "clicks": 100,
+        "impressions": 2000
+    },
+    {
+        "id": 2,
+        "dimensionType": "2024-01-02",
+        "clicks": 150,
+        "impressions": 2500
+    },
+    {
+        "id": 3,
+        "dimensionType": "2024-01-03",
+        "clicks": 80,
+        "impressions": 1500
+    },
+    {
+        "id": 4,
+        "dimensionType": "2024-01-04",
+        "clicks": 200,
+        "impressions": 3000
+    },
+    {
+        "id": 5,
+        "dimensionType": "2024-01-05",
+        "clicks": 120,
+        "impressions": 1800
+    },
+    {
+        "id": 6,
+        "dimensionType": "2024-01-06",
+        "clicks": 90,
+        "impressions": 1600
+    },
+    {
+        "id": 7,
+        "dimensionType": "2024-01-07",
+        "clicks": 60,
+        "impressions": 1400
+    },
+    {
+        "id": 8,
+        "dimensionType": "2024-01-08",
+        "clicks": 75,
+        "impressions": 1700
+    },
+    {
+        "id": 9,
+        "dimensionType": "2024-01-09",
+        "clicks": 130,
+        "impressions": 2200
+    },
+    {
+        "id": 10,
+        "dimensionType": "2024-01-10",
+        "clicks": 110,
+        "impressions": 2100
+    }
+]

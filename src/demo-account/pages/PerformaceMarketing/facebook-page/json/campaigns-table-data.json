@@ -1,0 +1,455 @@
+{
+    "campaigns": [
+        {
+            "id": 1,
+            "effective_status": "ACTIVE",
+            "name": "Mid Budget - Runwal Bliss",
+            "budget_value": 500,
+            "reach": 12000,
+            "impressions": 14000,
+            "spend": 450,
+            "clicks": 300,
+            "cpc": 1.5,
+            "cpm": 32,
+            "ctr": 2.1,
+            "cpp": 4.5,
+            "actions": [
+                {
+                    "action_type": "Messaging First Reply",
+                    "value": 25,
+                    "cost": 3.5
+                },
+                {
+                    "action_type": "Post Engagement",
+                    "value": 100,
+                    "cost": 4.1
+                },
+                {
+                    "action_type": "Post Save",
+                    "value": 50,
+                    "cost": 2.5
+                },
+                {
+                    "action_type": "Page Engagement",
+                    "value": 150,
+                    "cost": 5.0
+                },
+                {
+                    "action_type": "Lead",
+                    "value": 30,
+                    "cost": 10.0
+                },
+                {
+                    "action_type": "Post",
+                    "value": 60,
+                    "cost": 3.0
+                },
+                {
+                    "action_type": "Messaging Conversation Started",
+                    "value": 15,
+                    "cost": 1.8
+                },
+                {
+                    "action_type": "Lead Grouped",
+                    "value": 5,
+                    "cost": 12.0
+                },
+                {
+                    "action_type": "Thruplay",
+                    "value": 40,
+                    "cost": 2.2
+                },
+                {
+                    "action_type": "Post Reaction",
+                    "value": 60,
+                    "cost": 3.6
+                },
+                {
+                    "action_type": "Link Click",
+                    "value": 120,
+                    "cost": 1.2
+                },
+                {
+                    "action_type": "Messaging Block",
+                    "value": 10,
+                    "cost": 5.5
+                },
+                {
+                    "action_type": "Total Messaging Connection",
+                    "value": 80,
+                    "cost": 2.3
+                },
+                {
+                    "action_type": "Comment",
+                    "value": 20,
+                    "cost": 1.5
+                },
+                {
+                    "action_type": "Messaging User Depth",
+                    "value": 7,
+                    "cost": 0.7
+                }
+            ],
+            "ads": [
+                {
+                    "account_currency": "",
+                    "actions": [],
+                    "adset_name": "Mid Budget - Runwal Bliss",
+                    "campaign_name": "Mid Budget - Runwal Bliss",
+                    "clicks": 0,
+                    "cpc": 0,
+                    "cpm": 0,
+                    "cpp": 0,
+                    "ctr": 0,
+                    "effective_status": "WITH_ISSUES",
+                    "image_url": null,
+                    "impressions": 0,
+                    "instagram_permalink_url": null,
+                    "name": "Mid Budget - Runwal Bliss",
+                    "reach": 0,
+                    "spend": 0,
+                    "thumbnail_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "effective_status": "ACTIVE",
+            "name": "Oberoi Eternia Mulund",
+            "budget_value": 600,
+            "reach": 15000,
+            "impressions": 18000,
+            "spend": 500,
+            "clicks": 350,
+            "cpc": 1.43,
+            "cpm": 28,
+            "ctr": 2.5,
+            "cpp": 3.5,
+            "actions": [
+                {
+                    "action_type": "Messaging First Reply",
+                    "value": 30,
+                    "cost": 4.0
+                },
+                {
+                    "action_type": "Post Engagement",
+                    "value": 120,
+                    "cost": 4.5
+                },
+                {
+                    "action_type": "Post Save",
+                    "value": 60,
+                    "cost": 2.7
+                },
+                {
+                    "action_type": "Page Engagement",
+                    "value": 200,
+                    "cost": 8.0
+                },
+                {
+                    "action_type": "Lead",
+                    "value": 45,
+                    "cost": 9.0
+                },
+                {
+                    "action_type": "Post",
+                    "value": 80,
+                    "cost": 3.5
+                },
+                {
+                    "action_type": "Messaging Conversation Started",
+                    "value": 20,
+                    "cost": 2.0
+                },
+                {
+                    "action_type": "Lead Grouped",
+                    "value": 10,
+                    "cost": 11.0
+                },
+                {
+                    "action_type": "Thruplay",
+                    "value": 50,
+                    "cost": 2.5
+                },
+                {
+                    "action_type": "Post Reaction",
+                    "value": 70,
+                    "cost": 4.0
+                },
+                {
+                    "action_type": "Link Click",
+                    "value": 150,
+                    "cost": 1.0
+                },
+                {
+                    "action_type": "Messaging Block",
+                    "value": 15,
+                    "cost": 5.0
+                },
+                {
+                    "action_type": "Total Messaging Connection",
+                    "value": 90,
+                    "cost": 2.0
+                },
+                {
+                    "action_type": "Comment",
+                    "value": 25,
+                    "cost": 1.8
+                },
+                {
+                    "action_type": "Messaging User Depth",
+                    "value": 10,
+                    "cost": 0.8
+                }
+            ],
+            "ads": [
+                {
+                    "adset_name": "Oberoi Eternia Mulund",
+                    "campaign_name": "Oberoi Eternia Mulund",
+                    "clicks": 158,
+                    "cost_per_link_clicks": 24.6,
+                    "cpc": 12.92,
+                    "cpm": 152.48,
+                    "cpp": 193.07,
+                    "ctr": 1.18,
+                    "effective_status": "ACTIVE",
+                    "image_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg",
+                    "impressions": 13392,
+                    "instagram_permalink_url": "https://www.instagram.com/p/C9T_uMPgCs_/",
+                    "link_click_ctr": 0.62,
+                    "link_clicks": 83.0,
+                    "name": "Oberoi Eternia Mulund \u2013 Image",
+                    "reach": 10576,
+                    "spend": 2041.96,
+                    "thumbnail_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "effective_status": "ACTIVE",
+            "name": "Runwal Bliss - Kanjurmarg",
+            "budget_value": 300,
+            "reach": 8000,
+            "impressions": 10000,
+            "spend": 250,
+            "clicks": 200,
+            "cpc": 1.25,
+            "cpm": 30,
+            "ctr": 1.8,
+            "cpp": 4.0,
+            "actions": [
+                {
+                    "action_type": "Messaging First Reply",
+                    "value": 20,
+                    "cost": 3.0
+                },
+                {
+                    "action_type": "Post Engagement",
+                    "value": 80,
+                    "cost": 3.5
+                },
+                {
+                    "action_type": "Post Save",
+                    "value": 30,
+                    "cost": 1.5
+                },
+                {
+                    "action_type": "Page Engagement",
+                    "value": 120,
+                    "cost": 6.0
+                },
+                {
+                    "action_type": "Lead",
+                    "value": 25,
+                    "cost": 7.0
+                },
+                {
+                    "action_type": "Post",
+                    "value": 45,
+                    "cost": 2.2
+                },
+                {
+                    "action_type": "Messaging Conversation Started",
+                    "value": 10,
+                    "cost": 1.5
+                },
+                {
+                    "action_type": "Lead Grouped",
+                    "value": 4,
+                    "cost": 9.0
+                },
+                {
+                    "action_type": "Thruplay",
+                    "value": 35,
+                    "cost": 2.0
+                },
+                {
+                    "action_type": "Post Reaction",
+                    "value": 50,
+                    "cost": 3.0
+                },
+                {
+                    "action_type": "Link Click",
+                    "value": 90,
+                    "cost": 1.1
+                },
+                {
+                    "action_type": "Messaging Block",
+                    "value": 8,
+                    "cost": 4.5
+                },
+                {
+                    "action_type": "Total Messaging Connection",
+                    "value": 70,
+                    "cost": 2.1
+                },
+                {
+                    "action_type": "Comment",
+                    "value": 15,
+                    "cost": 1.2
+                },
+                {
+                    "action_type": "Messaging User Depth",
+                    "value": 5,
+                    "cost": 0.5
+                }
+            ],
+            "ads": [
+                {
+                    "adset_name": "Oberoi Eternia Mulund",
+                    "campaign_name": "Oberoi Eternia Mulund",
+                    "clicks": 26,
+                    "cost_per_link_clicks": 93.42,
+                    "cpc": 25.15,
+                    "cpm": 705.44,
+                    "cpp": 956.05,
+                    "ctr": 2.8,
+                    "effective_status": "ACTIVE",
+                    "image_url": null,
+                    "impressions": 927,
+                    "instagram_permalink_url": "https://www.instagram.com/p/C9PLAGfAha-/",
+                    "link_click_ctr": 0.76,
+                    "link_clicks": 7.0,
+                    "name": "Oberoi Eternia Mulund",
+                    "reach": 684,
+                    "spend": 653.94,
+                    "thumbnail_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg"
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "effective_status": "ACTIVE",
+            "name": "Auris Serenity Malad",
+            "budget_value": 300,
+            "reach": 12869,
+            "impressions": 17029,
+            "spend": 2671,
+            "clicks": 197,
+            "cpc": 13.25,
+            "cpm": 156.9,
+            "ctr": 1.16,
+            "cpp": 207.61,
+            "actions": [
+                {
+                    "action_type": "Messaging First Reply",
+                    "value": 15,
+                    "cost": 3.0
+                },
+                {
+                    "action_type": "Post Engagement",
+                    "value": 80,
+                    "cost": 3.5
+                },
+                {
+                    "action_type": "Post Save",
+                    "value": 30,
+                    "cost": 1.5
+                },
+                {
+                    "action_type": "Page Engagement",
+                    "value": 120,
+                    "cost": 6.0
+                },
+                {
+                    "action_type": "Lead",
+                    "value": 25,
+                    "cost": 7.0
+                },
+                {
+                    "action_type": "Post",
+                    "value": 45,
+                    "cost": 2.2
+                },
+                {
+                    "action_type": "Messaging Conversation Started",
+                    "value": 10,
+                    "cost": 1.5
+                },
+                {
+                    "action_type": "Lead Grouped",
+                    "value": 4,
+                    "cost": 9.0
+                },
+                {
+                    "action_type": "Thruplay",
+                    "value": 35,
+                    "cost": 2.0
+                },
+                {
+                    "action_type": "Post Reaction",
+                    "value": 50,
+                    "cost": 3.0
+                },
+                {
+                    "action_type": "Link Click",
+                    "value": 90,
+                    "cost": 1.1
+                },
+                {
+                    "action_type": "Messaging Block",
+                    "value": 8,
+                    "cost": 4.5
+                },
+                {
+                    "action_type": "Total Messaging Connection",
+                    "value": 70,
+                    "cost": 2.1
+                },
+                {
+                    "action_type": "Comment",
+                    "value": 15,
+                    "cost": 1.2
+                },
+                {
+                    "action_type": "Messaging User Depth",
+                    "value": 5,
+                    "cost": 0.5
+                }
+            ],
+            "ads": [
+                {
+                    "adset_name": "Auris Serenity Malad",
+                    "campaign_name": "Auris Serenity Malad",
+                    "clicks": 197,
+                    "cost_per_link_clicks": 27.23,
+                    "cpc": 13.55,
+                    "cpm": 157.08,
+                    "cpp": 208.01,
+                    "ctr": 1.16,
+                    "effective_status": "ACTIVE",
+                    "image_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg",
+                    "impressions": 16989,
+                    "instagram_permalink_url": "https://www.instagram.com/p/C9UDAn8gP8f/",
+                    "link_click_ctr": 0.58,
+                    "link_clicks": 98.0,
+                    "name": "Auris Serenity Malad \u2013 Image",
+                    "reach": 12829,
+                    "spend": 2668.55,
+                    "thumbnail_url": "https://i.pinimg.com/236x/66/95/26/66952690a9443b84132f7a87e0fa6fae.jpg"
+                }
+            ]
+        }
+    ]
+}

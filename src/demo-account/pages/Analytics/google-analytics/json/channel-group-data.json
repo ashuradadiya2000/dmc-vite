@@ -1,0 +1,118 @@
+{
+    "currentList": [
+        {
+            "currentData": "Organic Search",
+            "totalUsers": 1200,
+            "sessions": 1500,
+            "bounceRate": 50,
+            "averageSessionDuration": 120,
+            "totalRevenue": 300
+        },
+        {
+            "currentData": "Paid Search",
+            "totalUsers": 800,
+            "sessions": 1000,
+            "bounceRate": 30,
+            "averageSessionDuration": 200,
+            "totalRevenue": 150
+        },
+        {
+            "currentData": "Direct",
+            "totalUsers": 500,
+            "sessions": 600,
+            "bounceRate": 20,
+            "averageSessionDuration": 180,
+            "totalRevenue": 100
+        },
+        {
+            "currentData": "Unassigned",
+            "totalUsers": 700,
+            "sessions": 800,
+            "bounceRate": 25,
+            "averageSessionDuration": 150,
+            "totalRevenue": 200
+        },
+        {
+            "currentData": "Organic Social",
+            "totalUsers": 400,
+            "sessions": 500,
+            "bounceRate": 10,
+            "averageSessionDuration": 300,
+            "totalRevenue": 50
+        },
+        {
+            "currentData": "Cross-network",
+            "totalUsers": 400,
+            "sessions": 500,
+            "bounceRate": 10,
+            "averageSessionDuration": 300,
+            "totalRevenue": 50
+        },
+        {
+            "currentData": "Referral",
+            "totalUsers": 400,
+            "sessions": 500,
+            "bounceRate": 10,
+            "averageSessionDuration": 300,
+            "totalRevenue": 50
+        }
+    ],
+    "preList": [
+        {
+            "preData": "Organic Search",
+            "totalUsers": 1000,
+            "sessions": 1300,
+            "bounceRate": 40,
+            "averageSessionDuration": 110,
+            "totalRevenue": 250
+        },
+        {
+            "preData": "Paid Search",
+            "totalUsers": 700,
+            "sessions": 900,
+            "bounceRate": 25,
+            "averageSessionDuration": 190,
+            "totalRevenue": 120
+        },
+        {
+            "preData": "Direct",
+            "totalUsers": 450,
+            "sessions": 550,
+            "bounceRate": 15,
+            "averageSessionDuration": 170,
+            "totalRevenue": 90
+        },
+        {
+            "preData": "Unassigned",
+            "totalUsers": 600,
+            "sessions": 700,
+            "bounceRate": 20,
+            "averageSessionDuration": 140,
+            "totalRevenue": 180
+        },
+        {
+            "preData": "Organic Social",
+            "totalUsers": 350,
+            "sessions": 400,
+            "bounceRate": 5,
+            "averageSessionDuration": 320,
+            "totalRevenue": 40
+        },
+        {
+            "preData": "Cross-network",
+            "totalUsers": 350,
+            "sessions": 400,
+            "bounceRate": 5,
+            "averageSessionDuration": 320,
+            "totalRevenue": 40
+        },
+        {
+            "preData": "Referral",
+            "totalUsers": 350,
+            "sessions": 400,
+            "bounceRate": 5,
+            "averageSessionDuration": 320,
+            "totalRevenue": 40
+        }
+    ]
+}

@@ -1,0 +1,278 @@
+.daterangepicker-block .rmdp-range {
+  box-shadow: none !important;
+}
+
+.daterangepicker-block .rmdp-day-picker .rmdp-day.rmdp-selected span:not(.highlight) {
+  inset: 0;
+  box-shadow: none;
+}
+
+.daterangepicker-block .rmdp-day.rmdp-selected span:not(.highlight) {
+  background-color: #45025e;
+}
+
+.daterangepicker-block .rmdp-day:not(.rmdp-disabled):not(.rmdp-day-hidden) span:hover {
+  background-color: #49056359;
+}
+
+.daterangepicker-block .rmdp-day span,
+.daterangepicker-block .rmdp-range-hover.start,
+.daterangepicker-block .rmdp-range.start,
+.daterangepicker-block .rmdp-range-hover.end,
+.daterangepicker-block .rmdp-range.end {
+  border-radius: 0 !important;
+  font-size: 12px !important;
+}
+
+.daterangepicker-block .rmdp-header {
+  font-size: 13px;
+}
+
+.daterangepicker-block .rmdp-day,
+.daterangepicker-block .rmdp-week-day {
+  color: #1d141d;
+}
+
+.footer_area_actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  border-top: 1px solid #d6d8e3;
+}
+
+.daterangepicker-block .rmdp-day.rmdp-today span {
+  color: var(--bs-white);
+  background-color: #7b0da4;
+}
+
+.daterangepicker-block .rmdp-range {
+  color: var(--bs-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #45025e;
+}
+
+.daterangepicker-block .rmdp-range span {
+  color: var(--bs-white);
+}
+
+.daterangepicker-block .rmdp-week-day {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.daterangepicker-block .rmdp-day span {
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  padding: 0;
+}
+
+.daterangepicker-block .rmdp-week-day {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 2.667em;
+  color: rgb(132, 144, 149);
+}
+
+.daterangepicker-block .rmdp-shadow {
+  box-shadow: 0px 0px 12px rgba(0, 0, 0, .12);
+}
+
+.daterangepicker-block .rmdp-ep-shadow:after {
+  box-shadow: 0px 0px 12px rgba(0, 0, 0, .12);
+}
+
+.calendar_control {
+  width: 200px;
+  padding: 20px;
+  border-left: 1px solid #d6d8e3;
+}
+
+.presetlist-btn {
+  border: 1px solid #d6d8e3;
+  background-color: transparent;
+  display: block;
+  border-radius: 4px;
+  padding: 3px 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  width: 100%;
+  margin-bottom: 5px;
+}
+
+.presetlist-btn.active,
+.presetlist-btn:hover {
+  background-color: #d6d8e3;
+}
+
+.calendar-switch {
+  border: none;
+  background-color: transparent;
+  padding: 0;
+}
+
+.daterangepicker-block .groupby_day {
+  display: flex;
+  align-items: center;
+}
+
+.groupby_day span {
+  margin-right: 1rem;
+  white-space: nowrap;
+  color: #606266;
+  text-transform: capitalize;
+}
+
+.groupby_day .form-select {
+  font-size: 13px;
+}
+
+.daterangepicker-block .rmdp-calendar {
+  border: none;
+}
+
+.daterangepicker-block .rmdp-arrow-container:hover {
+  background-color: #45025e;
+  box-shadow: none;
+}
+
+.daterangepicker-block .rmdp-arrow {
+  border-right-color: #45025e;
+  border-bottom-color: #45025e;
+  height: 5px;
+  /* margin-top: 5px; */
+  padding: 3px;
+  width: 3px;
+}
+
+.daterangepicker-block .rmdp-input {
+  margin: 0;
+  border-radius: 100px;
+  min-height: 40px;
+  height: auto;
+  padding: 5px 10px 5px 40px;
+  box-shadow: none !important;
+  border: 1px solid var(--bs-gray-400);
+  width: 100%;
+  min-width: 230px;
+  font-size: 13px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background-image: url("../../assets/images/calender-black.png");
+  background-repeat: no-repeat;
+  background-size: 18px;
+  background-position: 12px center;
+}
+
+@media (max-width:575px) {
+  .daterangepicker-block .rmdp-input {
+    min-width: 210px;
+  }
+}
+
+.daterangepicker-block .rmdp-container .icon {
+  right: 10px !important;
+}
+
+.daterangepicker-block {
+  display: inline-flex;
+  align-items: center;
+  max-width: 230px;
+  width: 100%;
+  font-size: 12px;
+}
+
+.daterangepicker-block .rmdp-container {
+  width: 100%;
+}
+
+.compare-date .custom-switch {
+  display: flex;
+  align-items: center;
+}
+
+.footer_action_buttons {
+  display: flex;
+  grid-gap: 10px;
+}
+
+@media (max-width:575px) {
+
+  .daterangepicker-block,
+  .daterangepicker-block .rmdp-input {
+    min-width: 100%;
+    max-width: 100%;
+  }
+}
+
+.date-label {
+  padding-top: 10px;
+  text-align: left;
+  font-weight: 500;
+  color: #2d023d;
+}
+
+.daterangepicker-block .rmdp-day.rmdp-disabled {
+  color: #bebebe;
+  cursor: no-drop;
+}
+
+.coupon-datepicker {
+  max-width: 100%;
+}
+
+.coupon-datepicker .rmdp-input {
+  border: solid 1px var(--bs-gray-400);
+  border-radius: 4px;
+  min-height: 38px;
+  font-size: 13px;
+  background-position: 10px center;
+  padding-left: 35px;
+}
+
+.note-block {
+  max-width: 500px;
+  text-align: left;
+  color: var(--bs-red);
+}
+
+@media (max-width:991px) {
+  .rmdp-day-picker {
+    display: block !important;
+  }
+
+  .rmdp-top-class {
+    display: block !important;
+    overflow-y: auto;
+    max-height: 330px;
+  }
+
+  .calendar_control {
+    width: 100%;
+    padding: 5px 15px 15px;
+  }
+
+  .rmdp-wrapper {
+    width: 280px !important;
+  }
+
+  .footer_area_actions {
+    display: block;
+    padding: 15px;
+  }
+
+  .footer_action_buttons {
+    justify-content: space-between;
+  }
+
+  .footer_area_actions .note-block,
+  .daterangepicker-block .groupby_day {
+    margin-bottom: 15px;
+  }
+}

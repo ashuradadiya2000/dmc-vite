@@ -1,0 +1,64 @@
+{
+    "currentMetrics": {
+        "totalUsers": 5000,
+        "sessions": 3000,
+        "bounceRate": 45.5,
+        "engagedSessions": 2500,
+        "averageSessionDuration": 1200,
+        "eventCount": 150,
+        "totalRevenue": 100000
+    },
+    "previousMetrics": {
+        "totalUsers": 4800,
+        "sessions": 2900,
+        "bounceRate": 42.0,
+        "engagedSessions": 2400,
+        "averageSessionDuration": 1150,
+        "eventCount": 140,
+        "totalRevenue": 95000
+    },
+    "currentConversions": [
+        {
+            "conversionItem": [
+                {
+                    "dimensionValue": "Video Complate",
+                    "conversions": 150
+                },
+                {
+                    "dimensionValue": "Schedule A Call Per Click",
+                    "conversions": 100
+                }
+            ]
+        },
+        {
+            "conversionItem": [
+                {
+                    "dimensionValue": "GA4 Email Click per Click",
+                    "conversions": 80
+                }
+            ]
+        }
+    ],
+    "preConversions": [
+        {
+            "conversionItem": [
+                {
+                    "dimensionValue": "Video Complate",
+                    "conversions": 120
+                },
+                {
+                    "dimensionValue": "Schedule A Call Per Click",
+                    "conversions": 90
+                }
+            ]
+        },
+        {
+            "conversionItem": [
+                {
+                    "dimensionValue": "GA4 Email Click per Click",
+                    "conversions": 70
+                }
+            ]
+        }
+    ]
+}

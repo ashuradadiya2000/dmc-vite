@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "dimensionType": "best home interiors in New york",
+        "clicks": 150,
+        "impressions": 2000,
+        "ctr": 7.5,
+        "position": 2.3
+    },
+    {
+        "id": 2,
+        "dimensionType": "best interior decorator in New york",
+        "clicks": 100,
+        "impressions": 1500,
+        "ctr": 6.7,
+        "position": 3.1
+    },
+    {
+        "id": 3,
+        "dimensionType": "interior design and renovation",
+        "clicks": 250,
+        "impressions": 3000,
+        "ctr": 8.3,
+        "position": 1.5
+    },
+    {
+        "id": 4,
+        "dimensionType": "interior design and renovation company",
+        "clicks": 75,
+        "impressions": 800,
+        "ctr": 9.4,
+        "position": 4.2
+    },
+    {
+        "id": 5,
+        "dimensionType": "digital marketing company in navi New york",
+        "clicks": 300,
+        "impressions": 4000,
+        "ctr": 7.5,
+        "position": 1.0
+    },
+    {
+        "id": 6,
+        "dimensionType": "best interior design company in New york",
+        "clicks": 60,
+        "impressions": 700,
+        "ctr": 8.6,
+        "position": 5.0
+    },
+    {
+        "id": 7,
+        "dimensionType": "best interior design firms in New york",
+        "clicks": 180,
+        "impressions": 2500,
+        "ctr": 7.2,
+        "position": 2.8
+    },
+    {
+        "id": 8,
+        "dimensionType": "interior designers in south New york",
+        "clicks": 120,
+        "impressions": 1600,
+        "ctr": 7.5,
+        "position": 3.5
+    },
+    {
+        "id": 9,
+        "dimensionType": "interior firms in New york",
+        "clicks": 90,
+        "impressions": 1300,
+        "ctr": 6.9,
+        "position": 4.5
+    },
+    {
+        "id": 10,
+        "dimensionType": "residential interior designers in New york",
+        "clicks": 200,
+        "impressions": 2800,
+        "ctr": 7.1,
+        "position": 2.1
+    }
+]

@@ -1,0 +1,30 @@
+{
+    "pf": {
+        "desktop": {
+            "name": "desktop",
+            "metric1": [
+                100,
+                200,
+                300
+            ],
+            "metric2": [
+                400,
+                500,
+                600
+            ]
+        },
+        "mobile_app": {
+            "name": "mobile_app",
+            "metric1": [
+                150,
+                250,
+                350
+            ],
+            "metric2": [
+                450,
+                550,
+                650
+            ]
+        }
+    }
+}

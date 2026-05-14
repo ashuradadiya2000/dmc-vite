@@ -1,0 +1,16 @@
+[
+    {
+        "reach": 1200,
+        "impressions": 3000,
+        "link_clicks": 250,
+        "clicks": 500,
+        "ctr": 1.25,
+        "cpc": 0.5,
+        "cost_per_link_clicks": 0.75,
+        "cpp": 10,
+        "spend": 150,
+        "account_currency": "USD",
+        "result_value": 600,
+        "cost_per_result_value": 1.5
+    }
+]

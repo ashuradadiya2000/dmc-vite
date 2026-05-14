@@ -1,0 +1,42 @@
+[
+    {
+        "country": "USA",
+        "activeUsers": 1500
+    },
+    {
+        "country": "India",
+        "activeUsers": 1200
+    },
+    {
+        "country": "Brazil",
+        "activeUsers": 900
+    },
+    {
+        "country": "Germany",
+        "activeUsers": 850
+    },
+    {
+        "country": "UK",
+        "activeUsers": 700
+    },
+    {
+        "country": "France",
+        "activeUsers": 650
+    },
+    {
+        "country": "Canada",
+        "activeUsers": 600
+    },
+    {
+        "country": "Australia",
+        "activeUsers": 550
+    },
+    {
+        "country": "Mexico",
+        "activeUsers": 500
+    },
+    {
+        "country": "Spain",
+        "activeUsers": 450
+    }
+]

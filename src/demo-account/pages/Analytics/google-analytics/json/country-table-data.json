@@ -1,0 +1,57 @@
+[
+    {
+        "id": 1,
+        "country": "USA",
+        "totalUsers": 1500,
+        "sessions": 3000,
+        "bounceRate": 55.2,
+        "averageSessionDuration": 120.5,
+        "conversions": 120,
+        "eventCount": 5000,
+        "totalRevenue": 150
+    },
+    {
+        "id": 2,
+        "country": "India",
+        "totalUsers": 1200,
+        "sessions": 2400,
+        "bounceRate": 50.0,
+        "averageSessionDuration": 90.0,
+        "conversions": 100,
+        "eventCount": 3000,
+        "totalRevenue": 120
+    },
+    {
+        "id": 3,
+        "country": "Brazil",
+        "totalUsers": 900,
+        "sessions": 1800,
+        "bounceRate": 60.5,
+        "averageSessionDuration": 70.5,
+        "conversions": 90,
+        "eventCount": 2000,
+        "totalRevenue": 80
+    },
+    {
+        "id": 4,
+        "country": "Germany",
+        "totalUsers": 850,
+        "sessions": 1700,
+        "bounceRate": 40.3,
+        "averageSessionDuration": 110.0,
+        "conversions": 80,
+        "eventCount": 1500,
+        "totalRevenue": 70
+    },
+    {
+        "id": 5,
+        "country": "UK",
+        "totalUsers": 700,
+        "sessions": 1400,
+        "bounceRate": 45.0,
+        "averageSessionDuration": 80.0,
+        "conversions": 70,
+        "eventCount": 1200,
+        "totalRevenue": 60
+    }
+]

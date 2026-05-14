@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "dimensionType": "https://www.demo.com/",
+        "clicks": 150,
+        "impressions": 2000,
+        "ctr": 7.5,
+        "position": 2.3
+    },
+    {
+        "id": 2,
+        "dimensionType": "https://www.demo.com/?utm_source=local&utm_medium=organic&utm_campaign=gmb&utm_content=website%2BNew york",
+        "clicks": 100,
+        "impressions": 1500,
+        "ctr": 6.7,
+        "position": 3.1
+    },
+    {
+        "id": 3,
+        "dimensionType": "https://www.demo.com/careers/",
+        "clicks": 250,
+        "impressions": 3000,
+        "ctr": 8.3,
+        "position": 1.5
+    },
+    {
+        "id": 4,
+        "dimensionType": "https://www.demo.com/blog/the-impact-of-digital-technologies-on-society/",
+        "clicks": 75,
+        "impressions": 800,
+        "ctr": 9.4,
+        "position": 4.2
+    },
+    {
+        "id": 5,
+        "dimensionType": "https://www.demo.com/blog/importance-relevance-of-print-media-in-the-digital-era/",
+        "clicks": 300,
+        "impressions": 4000,
+        "ctr": 7.5,
+        "position": 1.0
+    },
+    {
+        "id": 6,
+        "dimensionType": "https://www.demo.com/outsourcing-india-seo-outsourcing/",
+        "clicks": 60,
+        "impressions": 700,
+        "ctr": 8.6,
+        "position": 5.0
+    },
+    {
+        "id": 7,
+        "dimensionType": "https://www.demo.com/about-us/",
+        "clicks": 180,
+        "impressions": 2500,
+        "ctr": 7.2,
+        "position": 2.8
+    },
+    {
+        "id": 8,
+        "dimensionType": "https://www.demo.com/blog/how-to-increase-followers-on-instagram-organically/",
+        "clicks": 120,
+        "impressions": 1600,
+        "ctr": 7.5,
+        "position": 3.5
+    },
+    {
+        "id": 9,
+        "dimensionType": "https://www.demo.com/contact-us/",
+        "clicks": 90,
+        "impressions": 1300,
+        "ctr": 6.9,
+        "position": 4.5
+    },
+    {
+        "id": 10,
+        "dimensionType": "https://www.demo.com/ppc-company-in-pune/",
+        "clicks": 200,
+        "impressions": 2800,
+        "ctr": 7.1,
+        "position": 2.1
+    }
+]

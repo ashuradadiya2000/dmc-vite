@@ -1,0 +1,225 @@
+.cr-chart-container {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    font-family: Arial, sans-serif;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    width: 100%;
+  }
+
+  @media screen  and (max-width:833px){
+    
+    .cr-chart-container {
+        gap: 30px;
+      }
+  }
+  .cr-chart-and-details-wrapper{
+    /* flex items-center justify-between flex-wrap */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+  .cr-chart-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* transform: rotate(200deg); */
+    /* flex-grow: 1; */
+    /* width: 100%; */
+  }
+  
+  .cr-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  .cr-item {
+    display: flex;
+    align-items: center;
+    /* justify-content: ; */
+    gap: 15px;
+    font-size: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .cr-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+  }
+  
+  .cr-branded {
+    background-color: #6D6BEF;
+  }
+  
+  .cr-non-branded {
+    background-color: #FDA951;
+  }
+  
+  .cr-label {
+    font-weight: bold;
+  }
+  
+  .cr-percentage {
+    color: #5AD681;
+    font-weight: bold;
+  }
+  
+  .cr-keywords {
+    color: gray;
+  }
+  
+  .cr-view-details {
+    background-color: #3D1E55;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+    transition: 0.3s;
+  }
+  
+  .cr-view-details:hover {
+    background-color: #53256F;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .cr-chart-container {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .cr-chart-and-details-wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+  
+    .cr-chart-wrapper {
+      width: 100%;
+      max-width: 280px; /* Adjust for mobile */
+    }
+  
+    .cr-item {
+      font-size: 0.9rem;
+    }
+  
+    .cr-view-details {
+      width: 100%;
+      text-align: center;
+    }
+  }
+  
+
+  /* bar chart */
+  .cr-bar-chart-container {
+    width: 100%;
+    /* max-width: 800px; */
+    margin: auto;
+  }
+  
+  .cr-custom-tooltip {
+    background: white;
+    padding: 8px 12px;
+    border-radius: 6px;
+    box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.15);
+    font-size: 12px;
+    text-align: left;
+  }
+  
+  .cr-tooltip-value {
+    color: #2ecc71;
+    font-weight: bold;
+  }
+  
+
+  
+  /* * HorizontalStackedChart  */
+  .horizontal-bar-chart-container {
+    width: 100%;
+    /* max-width: 800px; */
+    margin: auto;
+  }
+  
+  /* Tooltip Styling */
+  .horizontal-bar-custom-tooltip {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 14px;
+    text-align: left;
+    position: relative;
+    white-space: nowrap;
+  }
+
+  /* Tooltip Styling */
+  .horizontal-bar-tooltip {
+    background: white;
+    padding: 10px 14px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+    font-size: 14px;
+    text-align: left;
+    position: relative;
+    white-space: nowrap;
+  }
+  
+  /* Bold category name */
+  .horizontal-bar-tooltip strong {
+    font-size: 14px;
+    color: #222;
+  }
+  
+  /* "Keyword:" label */
+  .horizontal-bar-tooltip-label {
+    color: #888;
+    font-weight: 500;
+  }
+  
+  /* Keyword Value */
+  .horizontal-bar-tooltip-value {
+    font-weight: bold;
+    color: #3022AC;
+  }
+  
+  /* Green Up Arrow */
+  .horizontal-bar-arrow-up {
+    color: #2ecc71;
+    font-size: 14px;
+    font-weight: bold;
+  }
+  
+  /* Tooltip Arrow (Pointer) */
+  .horizontal-bar-tooltip-arrow {
+    content: "";
+    position: absolute;
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 8px solid white;
+  }
+  
+  /* Adjusting Gap Between Stacked Bars */
+  .apexcharts-bar-series.apexcharts-plot-series {
+    gap: 12px; /* Adds spacing between stacked bars */
+  }
+  
+  /* Responsive Adjustments */
+  @media (max-width: 768px) {
+    .horizontal-bar-chart-container {
+      max-width: 100%;
+    }
+  }

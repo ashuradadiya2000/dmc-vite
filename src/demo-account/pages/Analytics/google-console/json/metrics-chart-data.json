@@ -1,0 +1,32 @@
+{
+    "currentGSCData": [
+        {
+            "clicks": 100,
+            "impressions": 1000,
+            "ctr": 0.1,
+            "position": 2,
+            "dimensionType": "2024-10-01"
+        },
+        {
+            "clicks": 150,
+            "impressions": 1200,
+            "ctr": 0.125,
+            "position": 1.5,
+            "dimensionType": "2024-10-02"
+        },
+        {
+            "clicks": 200,
+            "impressions": 1300,
+            "ctr": 0.15,
+            "position": 1.2,
+            "dimensionType": "2024-10-03"
+        },
+        {
+            "clicks": 250,
+            "impressions": 1400,
+            "ctr": 0.18,
+            "position": 1.1,
+            "dimensionType": "2024-10-04"
+        }
+    ]
+}

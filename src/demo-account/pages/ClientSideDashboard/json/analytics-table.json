@@ -1,0 +1,272 @@
+{
+    "currentDefaultChannelGroup": {
+        "Organic Search": {
+            "totalUsers": 1200,
+            "sessions": 1000,
+            "bounceRate": 35.4,
+            "averageSessionDuration": 300,
+            "totalRevenue": 1500
+        },
+        "Direct": {
+            "totalUsers": 900,
+            "sessions": 850,
+            "bounceRate": 40.5,
+            "averageSessionDuration": 250,
+            "totalRevenue": 1200
+        },
+        "Social": {
+            "totalUsers": 600,
+            "sessions": 500,
+            "bounceRate": 30.0,
+            "averageSessionDuration": 200,
+            "totalRevenue": 800
+        },
+        "Email": {
+            "totalUsers": 400,
+            "sessions": 350,
+            "bounceRate": 25.0,
+            "averageSessionDuration": 400,
+            "totalRevenue": 600
+        },
+        "Referral": {
+            "totalUsers": 300,
+            "sessions": 280,
+            "bounceRate": 20.5,
+            "averageSessionDuration": 320,
+            "totalRevenue": 500
+        },
+        "Paid Search": {
+            "totalUsers": 700,
+            "sessions": 600,
+            "bounceRate": 28.0,
+            "averageSessionDuration": 330,
+            "totalRevenue": 900
+        },
+        "Display": {
+            "totalUsers": 450,
+            "sessions": 400,
+            "bounceRate": 33.0,
+            "averageSessionDuration": 290,
+            "totalRevenue": 700
+        },
+        "Affiliate": {
+            "totalUsers": 250,
+            "sessions": 230,
+            "bounceRate": 22.0,
+            "averageSessionDuration": 310,
+            "totalRevenue": 450
+        },
+        "Influencer": {
+            "totalUsers": 300,
+            "sessions": 290,
+            "bounceRate": 29.0,
+            "averageSessionDuration": 310,
+            "totalRevenue": 550
+        },
+        "Podcast": {
+            "totalUsers": 150,
+            "sessions": 140,
+            "bounceRate": 24.0,
+            "averageSessionDuration": 360,
+            "totalRevenue": 350
+        },
+        "Webinar": {
+            "totalUsers": 200,
+            "sessions": 190,
+            "bounceRate": 19.0,
+            "averageSessionDuration": 400,
+            "totalRevenue": 400
+        },
+        "Print": {
+            "totalUsers": 100,
+            "sessions": 90,
+            "bounceRate": 15.0,
+            "averageSessionDuration": 280,
+            "totalRevenue": 250
+        },
+        "SMS": {
+            "totalUsers": 180,
+            "sessions": 170,
+            "bounceRate": 18.0,
+            "averageSessionDuration": 250,
+            "totalRevenue": 300
+        },
+        "Television": {
+            "totalUsers": 250,
+            "sessions": 240,
+            "bounceRate": 21.0,
+            "averageSessionDuration": 310,
+            "totalRevenue": 600
+        },
+        "Radio": {
+            "totalUsers": 200,
+            "sessions": 180,
+            "bounceRate": 20.0,
+            "averageSessionDuration": 290,
+            "totalRevenue": 400
+        },
+        "Referral Program": {
+            "totalUsers": 120,
+            "sessions": 110,
+            "bounceRate": 16.0,
+            "averageSessionDuration": 320,
+            "totalRevenue": 200
+        },
+        "Guerilla": {
+            "totalUsers": 130,
+            "sessions": 120,
+            "bounceRate": 12.0,
+            "averageSessionDuration": 300,
+            "totalRevenue": 210
+        },
+        "Community": {
+            "totalUsers": 90,
+            "sessions": 80,
+            "bounceRate": 14.0,
+            "averageSessionDuration": 200,
+            "totalRevenue": 150
+        },
+        "Event Marketing": {
+            "totalUsers": 110,
+            "sessions": 100,
+            "bounceRate": 15.5,
+            "averageSessionDuration": 270,
+            "totalRevenue": 190
+        }
+    },
+    "preDefaultChannelGroup": {
+        "Organic Search": {
+            "totalUsers": 1100,
+            "sessions": 950,
+            "bounceRate": 33.1,
+            "averageSessionDuration": 290,
+            "totalRevenue": 1400
+        },
+        "Direct": {
+            "totalUsers": 850,
+            "sessions": 800,
+            "bounceRate": 38.5,
+            "averageSessionDuration": 240,
+            "totalRevenue": 1150
+        },
+        "Social": {
+            "totalUsers": 500,
+            "sessions": 450,
+            "bounceRate": 32.0,
+            "averageSessionDuration": 180,
+            "totalRevenue": 700
+        },
+        "Email": {
+            "totalUsers": 350,
+            "sessions": 300,
+            "bounceRate": 22.0,
+            "averageSessionDuration": 370,
+            "totalRevenue": 500
+        },
+        "Referral": {
+            "totalUsers": 280,
+            "sessions": 250,
+            "bounceRate": 18.0,
+            "averageSessionDuration": 300,
+            "totalRevenue": 400
+        },
+        "Paid Search": {
+            "totalUsers": 650,
+            "sessions": 580,
+            "bounceRate": 25.0,
+            "averageSessionDuration": 310,
+            "totalRevenue": 800
+        },
+        "Display": {
+            "totalUsers": 400,
+            "sessions": 350,
+            "bounceRate": 30.0,
+            "averageSessionDuration": 290,
+            "totalRevenue": 600
+        },
+        "Affiliate": {
+            "totalUsers": 200,
+            "sessions": 180,
+            "bounceRate": 20.0,
+            "averageSessionDuration": 320,
+            "totalRevenue": 400
+        },
+        "Influencer": {
+            "totalUsers": 250,
+            "sessions": 230,
+            "bounceRate": 27.0,
+            "averageSessionDuration": 310,
+            "totalRevenue": 500
+        },
+        "Podcast": {
+            "totalUsers": 130,
+            "sessions": 120,
+            "bounceRate": 23.0,
+            "averageSessionDuration": 350,
+            "totalRevenue": 320
+        },
+        "Webinar": {
+            "totalUsers": 180,
+            "sessions": 170,
+            "bounceRate": 20.0,
+            "averageSessionDuration": 390,
+            "totalRevenue": 380
+        },
+        "Print": {
+            "totalUsers": 90,
+            "sessions": 80,
+            "bounceRate": 14.0,
+            "averageSessionDuration": 270,
+            "totalRevenue": 210
+        },
+        "SMS": {
+            "totalUsers": 160,
+            "sessions": 150,
+            "bounceRate": 19.0,
+            "averageSessionDuration": 240,
+            "totalRevenue": 280
+        },
+        "Television": {
+            "totalUsers": 200,
+            "sessions": 190,
+            "bounceRate": 18.0,
+            "averageSessionDuration": 280,
+            "totalRevenue": 500
+        },
+        "Radio": {
+            "totalUsers": 170,
+            "sessions": 160,
+            "bounceRate": 15.0,
+            "averageSessionDuration": 270,
+            "totalRevenue": 370
+        },
+        "Referral Program": {
+            "totalUsers": 100,
+            "sessions": 90,
+            "bounceRate": 10.0,
+            "averageSessionDuration": 300,
+            "totalRevenue": 180
+        },
+        "Guerilla": {
+            "totalUsers": 110,
+            "sessions": 100,
+            "bounceRate": 12.0,
+            "averageSessionDuration": 290,
+            "totalRevenue": 170
+        },
+        "Community": {
+            "totalUsers": 70,
+            "sessions": 60,
+            "bounceRate": 11.0,
+            "averageSessionDuration": 200,
+            "totalRevenue": 130
+        },
+        "Event Marketing": {
+            "totalUsers": 90,
+            "sessions": 80,
+            "bounceRate": 10.5,
+            "averageSessionDuration": 250,
+            "totalRevenue": 160
+        }
+    }
+}

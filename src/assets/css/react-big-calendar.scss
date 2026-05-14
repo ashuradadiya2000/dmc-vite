@@ -1,0 +1,89 @@
+.rbc-calendar {
+  .rbc-toolbar {
+    font-size: 13px;
+    grid-gap: 10px;
+  }
+  .rbc-today {
+    background-color: #fcf5ff;
+  }
+  .rbc-header {
+    padding: 10px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 400;
+    background-color: var(--primary);
+  }
+  .rbc-month-view {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--bs-border-color);
+  }
+  .rbc-day-bg + .rbc-day-bg {
+    border-left-color: var(--bs-border-color);
+  }
+  .rbc-row-segment {
+    padding: 0 8px 8px 8px;
+  }
+  .rbc-toolbar-label {
+    font-size: 22px;
+    font-weight: 600;
+    color: #000000;
+  }
+  .rbc-row {
+    min-height: 42px;
+    border-radius: 10px;
+  }
+  .rbc-btn-group {
+    background-color: #fcf5ff;
+    border-radius: 100px;
+    overflow: hidden;
+    border: 1px solid #45025e;
+  }
+  .rbc-toolbar {
+    button {
+      border: none;
+      padding: 7px 16px;
+      font-weight: 500;
+      color: #827787;
+      ~ button {
+        border-left: 1px solid #45025e;
+      }
+      &:focus,
+      &:hover,
+      &.rbc-active {
+        background-color: #45025e;
+        color: #ffffff;
+      }
+    }
+  }
+  .rbc-show-more {
+    color: #45025e;
+  }
+  .rbc-date-cell {
+    text-align: left;
+    padding-left: 5px;
+  }
+  .rbc-event,
+  .rbc-day-slot .rbc-background-event {
+    font-size: 12px;
+    font-weight: 500;
+    background-color: #45025e;
+    border: 1px solid #2d023d;
+  }
+  .rbc-agenda-view table.rbc-agenda-table thead > tr > th {
+    padding: 10px;
+  }
+  .rbc-date-cell {
+    padding-top: 5px;
+  }
+  .rbc-day-slot .rbc-event-content {
+    line-height: 1.2;
+  }
+  .rbc-time-view{
+    .rbc-day-slot{
+      .rbc-event{
+        position: absolute !important;
+      }
+    }
+  }
+}

@@ -1,0 +1,570 @@
+{
+    "topGainers": [
+        {
+            "keyword": "luxury interior designers",
+            "change": 1,
+            "position": 1,
+            "sec_max_date_position": 2,
+            "search_volume": 390,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 2,
+                "day_2": 1
+            }
+        },
+        {
+            "keyword": "home renovation new york",
+            "change": 1,
+            "position": 2,
+            "sec_max_date_position": 3,
+            "search_volume": 170,
+            "href": "https://www.demo.com/",
+            "days": {
+                "day_1": 3,
+                "day_2": 2
+            }
+        },
+        {
+            "keyword": "top interior designers in new york",
+            "change": 1,
+            "position": 2,
+            "sec_max_date_position": 3,
+            "search_volume": 590,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 3,
+                "day_2": 2
+            }
+        },
+        {
+            "keyword": "luxury interior company",
+            "change": 1,
+            "position": 4,
+            "sec_max_date_position": 5,
+            "search_volume": 10,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 5,
+                "day_2": 4
+            }
+        },
+        {
+            "keyword": "residential interior designers in new york",
+            "change": 1,
+            "position": 4,
+            "sec_max_date_position": 5,
+            "search_volume": 210,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 5,
+                "day_2": 4
+            }
+        },
+        {
+            "keyword": "top interior design companies in new york",
+            "change": 2,
+            "position": 4,
+            "sec_max_date_position": 6,
+            "search_volume": 140,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 6,
+                "day_2": 4
+            }
+        },
+        {
+            "keyword": "professional interior designer",
+            "change": 1,
+            "position": 5,
+            "sec_max_date_position": 6,
+            "search_volume": 170,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 6,
+                "day_2": 5
+            }
+        },
+        {
+            "keyword": "commercial interior designers in new york",
+            "change": 1,
+            "position": 7,
+            "sec_max_date_position": 8,
+            "search_volume": 260,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 8,
+                "day_2": 7
+            }
+        },
+        {
+            "keyword": "interior architects new york",
+            "change": 2,
+            "position": 8,
+            "sec_max_date_position": 10,
+            "search_volume": 70,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 10,
+                "day_2": 8
+            }
+        },
+        {
+            "keyword": "best interior company in new york",
+            "change": 91,
+            "position": 9,
+            "sec_max_date_position": 0,
+            "search_volume": 30,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 0,
+                "day_2": 9
+            }
+        },
+        {
+            "keyword": "best interior designers in thane",
+            "change": 1,
+            "position": 9,
+            "sec_max_date_position": 10,
+            "search_volume": 390,
+            "href": "https://www.demo.com/top-budget-friendly-interior-designers-in-thane/",
+            "days": {
+                "day_1": 10,
+                "day_2": 9
+            }
+        },
+        {
+            "keyword": "interior decorators",
+            "change": 1,
+            "position": 9,
+            "sec_max_date_position": 10,
+            "search_volume": 22200,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 10,
+                "day_2": 9
+            }
+        },
+        {
+            "keyword": "residential interior solution",
+            "change": 3,
+            "position": 10,
+            "sec_max_date_position": 13,
+            "search_volume": 10,
+            "href": "https://www.demo.com/residential-interior-designer-in-new york/",
+            "days": {
+                "day_1": 13,
+                "day_2": 10
+            }
+        },
+        {
+            "keyword": "interior decorators in thane",
+            "change": 1,
+            "position": 11,
+            "sec_max_date_position": 12,
+            "search_volume": 2900,
+            "href": "https://www.demo.com/top-budget-friendly-interior-designers-in-thane/",
+            "days": {
+                "day_1": 12,
+                "day_2": 11
+            }
+        },
+        {
+            "keyword": "interior decoration of drawing room",
+            "change": 2,
+            "position": 14,
+            "sec_max_date_position": 16,
+            "search_volume": 390,
+            "href": "https://www.demo.com/drawing-room-interior-design/",
+            "days": {
+                "day_1": 16,
+                "day_2": 14
+            }
+        },
+        {
+            "keyword": "interior design new york",
+            "change": 1,
+            "position": 15,
+            "sec_max_date_position": 16,
+            "search_volume": 1000,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 16,
+                "day_2": 15
+            }
+        },
+        {
+            "keyword": "bathroom renovation new york",
+            "change": 4,
+            "position": 16,
+            "sec_max_date_position": 20,
+            "search_volume": 30,
+            "href": "https://www.demo.com/bathroom-interior-designer-in-new york/",
+            "days": {
+                "day_1": 20,
+                "day_2": 16
+            }
+        },
+        {
+            "keyword": "interior design wardrobe",
+            "change": 1,
+            "position": 20,
+            "sec_max_date_position": 21,
+            "search_volume": 6600,
+            "href": "https://www.demo.com/wardrobe-interior-design/",
+            "days": {
+                "day_1": 21,
+                "day_2": 20
+            }
+        },
+        {
+            "keyword": "bed design indian style",
+            "change": 3,
+            "position": 23,
+            "sec_max_date_position": 26,
+            "search_volume": 170,
+            "href": "https://www.demo.com/bed-design/",
+            "days": {
+                "day_1": 26,
+                "day_2": 23
+            }
+        },
+        {
+            "keyword": "interior design for bathroom",
+            "change": 25,
+            "position": 23,
+            "sec_max_date_position": 48,
+            "search_volume": 9900,
+            "href": "https://www.demo.com/modern-bathroom-design/",
+            "days": {
+                "day_1": 48,
+                "day_2": 23
+            }
+        },
+        {
+            "keyword": "home interior solution",
+            "change": 1,
+            "position": 26,
+            "sec_max_date_position": 27,
+            "search_volume": 140,
+            "href": "https://www.demo.com/interior-designers-and-decorators-offer-smart-solutions-for-your-home/",
+            "days": {
+                "day_1": 27,
+                "day_2": 26
+            }
+        },
+        {
+            "keyword": "drawing room decoration",
+            "change": 2,
+            "position": 30,
+            "sec_max_date_position": 32,
+            "search_volume": 9900,
+            "href": "https://www.demo.com/drawing-room-interior-design/",
+            "days": {
+                "day_1": 32,
+                "day_2": 30
+            }
+        },
+        {
+            "keyword": "interior design services new york",
+            "change": 4,
+            "position": 35,
+            "sec_max_date_position": 39,
+            "search_volume": 10,
+            "href": "https://www.demo.com/a-complete-guide-to-choose-the-best-interior-design-services-in-new york/",
+            "days": {
+                "day_1": 39,
+                "day_2": 35
+            }
+        }
+    ],
+    "topLosers": [
+        {
+            "keyword": "best residential interior designers in new york",
+            "change": 1,
+            "position": 3,
+            "sec_max_date_position": 2,
+            "search_volume": 110,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 2,
+                "day_2": 3
+            }
+        },
+        {
+            "keyword": "top interior design firms in new york",
+            "change": 1,
+            "position": 3,
+            "sec_max_date_position": 2,
+            "search_volume": 140,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 2,
+                "day_2": 3
+            }
+        },
+        {
+            "keyword": "best interior design firms in new york",
+            "change": 1,
+            "position": 4,
+            "sec_max_date_position": 3,
+            "search_volume": 40,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 3,
+                "day_2": 4
+            }
+        },
+        {
+            "keyword": "home interior designers new york",
+            "change": 1,
+            "position": 6,
+            "sec_max_date_position": 5,
+            "search_volume": 110,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 5,
+                "day_2": 6
+            }
+        },
+        {
+            "keyword": "best interior design in new york",
+            "change": 1,
+            "position": 6,
+            "sec_max_date_position": 5,
+            "search_volume": 70,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 5,
+                "day_2": 6
+            }
+        },
+        {
+            "keyword": "interior designers new york",
+            "change": 1,
+            "position": 7,
+            "sec_max_date_position": 6,
+            "search_volume": 6600,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 6,
+                "day_2": 7
+            }
+        },
+        {
+            "keyword": "interior firms in new york",
+            "change": 1,
+            "position": 8,
+            "sec_max_date_position": 7,
+            "search_volume": 1300,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 7,
+                "day_2": 8
+            }
+        },
+        {
+            "keyword": "best interior decorators near me",
+            "change": 1,
+            "position": 8,
+            "sec_max_date_position": 7,
+            "search_volume": 1900,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 7,
+                "day_2": 8
+            }
+        },
+        {
+            "keyword": "residential interior designers",
+            "change": 1,
+            "position": 9,
+            "sec_max_date_position": 8,
+            "search_volume": 1000,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 8,
+                "day_2": 9
+            }
+        },
+        {
+            "keyword": "home interior designers",
+            "change": 2,
+            "position": 10,
+            "sec_max_date_position": 8,
+            "search_volume": 110000,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 8,
+                "day_2": 10
+            }
+        },
+        {
+            "keyword": "interior design company in new york",
+            "change": 1,
+            "position": 10,
+            "sec_max_date_position": 9,
+            "search_volume": 1300,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 9,
+                "day_2": 10
+            }
+        },
+        {
+            "keyword": "best office interior designers in new york",
+            "change": 2,
+            "position": 11,
+            "sec_max_date_position": 9,
+            "search_volume": 20,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 9,
+                "day_2": 11
+            }
+        },
+        {
+            "keyword": "interior design for house modern",
+            "change": 1,
+            "position": 11,
+            "sec_max_date_position": 10,
+            "search_volume": 880,
+            "href": "https://www.demo.com/stunning-interior-design-for-house-modern-top-10-tips-to-design-stylish-homes/",
+            "days": {
+                "day_1": 10,
+                "day_2": 11
+            }
+        },
+        {
+            "keyword": "house interior designers near me",
+            "change": 1,
+            "position": 11,
+            "sec_max_date_position": 10,
+            "search_volume": 2900,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 10,
+                "day_2": 11
+            }
+        },
+        {
+            "keyword": "interior design contractors",
+            "change": 1,
+            "position": 14,
+            "sec_max_date_position": 13,
+            "search_volume": 260,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 13,
+                "day_2": 14
+            }
+        },
+        {
+            "keyword": "residential interior designers near me",
+            "change": 1,
+            "position": 15,
+            "sec_max_date_position": 14,
+            "search_volume": 30,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 14,
+                "day_2": 15
+            }
+        },
+        {
+            "keyword": "office interior designers in thane",
+            "change": 1,
+            "position": 15,
+            "sec_max_date_position": 14,
+            "search_volume": 10,
+            "href": "https://www.demo.com/top-budget-friendly-interior-designers-in-thane/",
+            "days": {
+                "day_1": 14,
+                "day_2": 15
+            }
+        },
+        {
+            "keyword": "home interiors in new york",
+            "change": 3,
+            "position": 15,
+            "sec_max_date_position": 12,
+            "search_volume": 170,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 12,
+                "day_2": 15
+            }
+        },
+        {
+            "keyword": "interior design services near me",
+            "change": 1,
+            "position": 15,
+            "sec_max_date_position": 14,
+            "search_volume": 320,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 14,
+                "day_2": 15
+            }
+        },
+        {
+            "keyword": "interior design services in new york",
+            "change": 3,
+            "position": 17,
+            "sec_max_date_position": 14,
+            "search_volume": 140,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 14,
+                "day_2": 17
+            }
+        },
+        {
+            "keyword": "luxury interior designers in india",
+            "change": 2,
+            "position": 19,
+            "sec_max_date_position": 17,
+            "search_volume": 170,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 17,
+                "day_2": 19
+            }
+        },
+        {
+            "keyword": "commercial interior designers near me",
+            "change": 1,
+            "position": 19,
+            "sec_max_date_position": 18,
+            "search_volume": 210,
+            "href": "https://www.demo.com/top-10-high-end-interior-designers-in-new york-of-2023-transform-your-home-with-style/",
+            "days": {
+                "day_1": 18,
+                "day_2": 19
+            }
+        },
+        {
+            "keyword": "interior design for drawing room",
+            "change": 11,
+            "position": 32,
+            "sec_max_date_position": 21,
+            "search_volume": 14800,
+            "href": "https://www.demo.com/drawing-room-interior-design/",
+            "days": {
+                "day_1": 21,
+                "day_2": 32
+            }
+        },
+        {
+            "keyword": "office interior designers new york",
+            "change": 1,
+            "position": 46,
+            "sec_max_date_position": 45,
+            "search_volume": 10,
+            "href": "https://www.demo.com/best-15-luxury-interior-designers-in-new york/",
+            "days": {
+                "day_1": 45,
+                "day_2": 46
+            }
+        }
+    ]
+}

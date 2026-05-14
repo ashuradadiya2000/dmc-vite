@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "dimensionType": "Mobile",
+        "clicks": 120,
+        "impressions": 1500,
+        "ctr": 8.0,
+        "position": 1.5
+    },
+    {
+        "id": 2,
+        "dimensionType": "Desktop",
+        "clicks": 200,
+        "impressions": 2500,
+        "ctr": 8.0,
+        "position": 2.0
+    },
+    {
+        "id": 3,
+        "dimensionType": "Tablet",
+        "clicks": 90,
+        "impressions": 1100,
+        "ctr": 8.2,
+        "position": 2.8
+    },
+    {
+        "id": 4,
+        "dimensionType": "Smart TV",
+        "clicks": 30,
+        "impressions": 400,
+        "ctr": 7.5,
+        "position": 3.6
+    },
+    {
+        "id": 5,
+        "dimensionType": "Wearable",
+        "clicks": 15,
+        "impressions": 300,
+        "ctr": 5.0,
+        "position": 4.5
+    },
+    {
+        "id": 6,
+        "dimensionType": "Game Console",
+        "clicks": 45,
+        "impressions": 600,
+        "ctr": 7.5,
+        "position": 3.0
+    },
+    {
+        "id": 7,
+        "dimensionType": "Other",
+        "clicks": 20,
+        "impressions": 250,
+        "ctr": 8.0,
+        "position": 4.0
+    },
+    {
+        "id": 8,
+        "dimensionType": "Laptop",
+        "clicks": 160,
+        "impressions": 1800,
+        "ctr": 8.9,
+        "position": 1.8
+    },
+    {
+        "id": 9,
+        "dimensionType": "Smartphone",
+        "clicks": 180,
+        "impressions": 2000,
+        "ctr": 9.0,
+        "position": 1.0
+    },
+    {
+        "id": 10,
+        "dimensionType": "Phablet",
+        "clicks": 70,
+        "impressions": 900,
+        "ctr": 7.8,
+        "position": 2.5
+    }
+]

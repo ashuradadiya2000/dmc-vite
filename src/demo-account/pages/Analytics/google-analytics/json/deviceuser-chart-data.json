@@ -1,0 +1,22 @@
+[
+    {
+        "devicesName": "Desktop",
+        "activeUsers": 120
+    },
+    {
+        "devicesName": "Mobile",
+        "activeUsers": 80
+    },
+    {
+        "devicesName": "Tablet",
+        "activeUsers": 40
+    },
+    {
+        "devicesName": "Smart TV",
+        "activeUsers": 20
+    },
+    {
+        "devicesName": "Others",
+        "activeUsers": 10
+    }
+]

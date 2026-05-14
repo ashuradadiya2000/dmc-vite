@@ -1,0 +1,14 @@
+[
+    {
+        "dimensionType": "DESKTOP",
+        "impressions": 1500
+    },
+    {
+        "dimensionType": "MOBILE",
+        "impressions": 2000
+    },
+    {
+        "dimensionType": "TABLET",
+        "impressions": 1200
+    }
+]

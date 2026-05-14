@@ -1,0 +1,46 @@
+[
+    {
+        "href": "https://www.demo.com/products/",
+        "keywordTotal": 1,
+        "maxAverageTotal": 7,
+        "avgKeywordTotal": -1,
+        "items": [
+            {
+                "keyword": "Fabric Louvers Moulding",
+                "position": 7,
+                "search_volume": 0
+            }
+        ]
+    },
+    {
+        "href": "https://www.demo.com/",
+        "keywordTotal": 2,
+        "maxAverageTotal": 15,
+        "avgKeywordTotal": -2,
+        "items": [
+            {
+                "keyword": "louvers interior moulding",
+                "position": 27,
+                "search_volume": 0
+            },
+            {
+                "keyword": "louvers moulding manufacturers in india",
+                "position": 3,
+                "search_volume": 0
+            }
+        ]
+    },
+    {
+        "href": "https://www.demo.com/decorative-mouldings/",
+        "keywordTotal": 1,
+        "maxAverageTotal": 13,
+        "avgKeywordTotal": -2,
+        "items": [
+            {
+                "keyword": "Louvers Moulding in Bangalore",
+                "position": 13,
+                "search_volume": 0
+            }
+        ]
+    }
+]
